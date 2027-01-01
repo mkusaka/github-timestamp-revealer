@@ -1,7 +1,7 @@
 import { defineManifest } from "@crxjs/vite-plugin";
 import packageJson from "../package.json";
 
-export default defineManifest({
+export default defineManifest<string>({
   name: "GitHub Timestamp Revealer",
   version: packageJson.version,
   description: "Shows absolute timestamps next to GitHub relative time labels.",
