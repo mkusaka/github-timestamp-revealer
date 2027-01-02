@@ -2,7 +2,7 @@
   "devDependencies": {
     "@crxjs/vite-plugin": "2.7.1",
     "@testing-library/dom": "10.4.2",
-    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/jest-dom": "8.0.0",
     "@types/chrome": "0.3.10",
     "@vitest/ui": "4.1.12",
     "happy-dom": "21.0.4",
